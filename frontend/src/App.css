@@ -1,0 +1,154 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #f2f4f8;
+  font-family: Arial, sans-serif;
+}
+
+.App {
+  text-align: center;
+  margin: 50px auto;
+  max-width: 750px;
+  background: white;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+h1,
+h2 {
+  color: #222;
+}
+
+.auth-container {
+  text-align: center;
+  margin: 80px auto;
+  max-width: 450px;
+  background: white;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.auth-form,
+.task-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 20px auto;
+}
+
+input,
+select {
+  padding: 12px;
+  font-size: 16px;
+  border: 1px solid #d8dce3;
+  border-radius: 8px;
+}
+
+button {
+  padding: 10px 16px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+.secondary-btn {
+  background-color: #6c757d;
+}
+
+.secondary-btn:hover {
+  background-color: #565e64;
+}
+
+.logout-btn {
+  background-color: #343a40;
+  margin-bottom: 20px;
+}
+
+.logout-btn:hover {
+  background-color: #1d2124;
+}
+
+.stats {
+  display: flex;
+  justify-content: space-around;
+  background-color: #eef4ff;
+  border-radius: 10px;
+  padding: 12px;
+  margin: 20px 0;
+  font-weight: bold;
+}
+
+.filters {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin: 15px 0;
+}
+
+.task-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+.task-list li {
+  display: grid;
+  grid-template-columns: 1fr 100px 110px;
+  align-items: center;
+  gap: 10px;
+  background-color: #f8f9fa;
+  margin-bottom: 10px;
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+}
+
+.task-list span {
+  cursor: pointer;
+  text-align: left;
+}
+
+.completed span {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.delete-btn {
+  background-color: #dc3545;
+}
+
+.delete-btn:hover {
+  background-color: #a71d2a;
+}
+
+.priority {
+  padding: 6px 8px;
+  border-radius: 8px;
+  color: white;
+  font-size: 14px;
+}
+
+.priority-Faible {
+  background-color: #28a745;
+}
+
+.priority-Moyenne {
+  background-color: #ffc107;
+  color: #222;
+}
+
+.priority-Haute {
+  background-color: #dc3545;
+}
